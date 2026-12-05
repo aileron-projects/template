@@ -1,3 +1,3 @@
 module github.com/aileron-projects/template
 
-go 1.26
+go 1.27
