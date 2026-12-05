@@ -9,4 +9,4 @@ permissions:
 
 jobs:
   review:
-    uses: aileron-projects/workflows/.github/workflows/reviewdog-go-library.yaml@v0.0.1
+    uses: aileron-projects/workflows/.github/workflows/reviewdog-go-library.yaml@v0.0.2

@@ -6,4 +6,4 @@ on:
 
 jobs:
   test:
-    uses: aileron-projects/workflows/.github/workflows/test-go-library.yaml@v0.0.1
+    uses: aileron-projects/workflows/.github/workflows/test-go-library.yaml@v0.0.2

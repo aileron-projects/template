@@ -5,6 +5,9 @@ on:
     tags:
       - 'v*.*.*'
 
+permissions:
+  contents: write
+
 jobs:
   release:
-    uses: aileron-projects/workflows/.github/workflows/release-go-library.yaml@v0.0.1
+    uses: aileron-projects/workflows/.github/workflows/release-go-library.yaml@v0.0.2
