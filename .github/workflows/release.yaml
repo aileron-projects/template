@@ -7,4 +7,4 @@ on:
 
 jobs:
   release:
-    uses: aileron-projects/workflows/.github/workflows/release-go-library.yaml@main
+    uses: aileron-projects/workflows/.github/workflows/release-go-library.yaml@v0.0.1

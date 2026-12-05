@@ -5,4 +5,4 @@ on:
 
 jobs:
   review:
-    uses: aileron-projects/workflows/.github/workflows/reviewdog-go-library.yaml@main
+    uses: aileron-projects/workflows/.github/workflows/reviewdog-go-library.yaml@v0.0.1
